@@ -143,8 +143,6 @@ if st.button("Analyze"):
         'MTRANS': mtrans
     }
 
-    # hello
-
     # Lifestyle df for cluster model
     lifestyle_df = pd.DataFrame([{
         'FAVC': favc,

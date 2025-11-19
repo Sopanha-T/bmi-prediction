@@ -6,10 +6,10 @@ import matplotlib.pyplot as plt
 # ---------- Load models and preprocess bundle ----------
 @st.cache_resource
 def load_all():
-    rf_model = joblib.load("randomforest1.joblib")
-    lr_model = joblib.load("logisticregression1.joblib")
-    preprocess_bundle = joblib.load("preprocess1.joblib")
-    clust_pipe = joblib.load("lifestyle_cluster_model.joblib")
+    rf_model = joblib.load("./models/randomforest1.joblib")
+    lr_model = joblib.load("./models/logisticregression1.joblib")
+    preprocess_bundle = joblib.load("./models/preprocess1.joblib")
+    clust_pipe = joblib.load("./models/lifestyle_cluster_model.joblib")
     return rf_model, lr_model, preprocess_bundle, clust_pipe
 
 rf_model, lr_model, preprocess_bundle, clust_pipe = load_all()
